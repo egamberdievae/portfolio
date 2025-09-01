@@ -7,7 +7,7 @@ const Footer = () => {
       <div className="container">
         <div className="footer-content">
           <div className="footer-info">
-            <h3>Xullas</h3>
+            <h3>Egazo</h3>
             <p>Frontend React Dasturchi</p>
           </div>
           <div className="footer-links">
@@ -25,7 +25,7 @@ const Footer = () => {
         </div>
         <div className="footer-bottom">
           <p>
-            &copy; {new Date().getFullYear()} Xullas. Barcha huquqlar
+            &copy; {new Date().getFullYear()} Egazo. Barcha huquqlar
             himoyalangan.
           </p>
         </div>

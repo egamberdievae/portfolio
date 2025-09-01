@@ -24,11 +24,6 @@ const Navigation = ({ isOpen, toggleMenu }) => {
           </a>
         </li>
         <li>
-          <a href="#projects" onClick={() => scrollToSection("projects")}>
-            Loyihalar
-          </a>
-        </li>
-        <li>
           <a href="#skills" onClick={() => scrollToSection("skills")}>
             Ko'nikmalar
           </a>

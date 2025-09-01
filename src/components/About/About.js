@@ -21,7 +21,8 @@ const About = () => {
             </p>
             <p>
               Bo'sh vaqtimda yangi texnologiyalar haqida maqolalar o'qishni, kod
-              yozishni va loyihalar yaratishni yaxshi ko'raman.
+              yozishni va loyihalar yaratishni yaxshi ko'raman. Hozirda "Fayz
+              Ta'lim" da dars berishni davom ettiriyapman.
             </p>
           </div>
           <div className="about-stats">

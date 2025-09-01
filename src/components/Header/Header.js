@@ -13,7 +13,7 @@ const Header = () => {
     <header className="header">
       <div className="container">
         <div className="logo">
-          <h2>E'zoza</h2>
+          <h2>Egazo</h2>
         </div>
         <Navigation isOpen={isMenuOpen} toggleMenu={toggleMenu} />
         <button className="menu-toggle" onClick={toggleMenu}>

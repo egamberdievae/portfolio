@@ -9,15 +9,17 @@ const Hero = () => {
           <h1>
             Salom, men <span className="highlight">E'zoza</span>
           </h1>
-          <h2>Frontend React Dasturchi</h2>
+          <h2>Frontend Dasturchi</h2>
           <p>
             Men yangi texnologiyalar va zamonaviy web ilovalar yaratishni yaxshi
             ko'radigan dasturchiman. Mening asosiy maqsadim foydalanuvchilar
-            uchun qulay va chiroyli interfeyslar yaratish.
+            uchun qulay va chiroyli interfeyslar yaratish. Hozirda Frontend
+            yo'nalishida o'rgangan bilimlarimni yosh bolalarga o'rgatib
+            kelyapman.
           </p>
           <div className="hero-buttons">
-            <a href="#projects" className="btn btn-primary">
-              Loyihalarim
+            <a href="#skills" className="btn btn-primary">
+              Ko'nikmalar
             </a>
             <a href="#contact" className="btn btn-secondary">
               Bog'lanish
